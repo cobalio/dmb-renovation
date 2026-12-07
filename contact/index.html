@@ -996,8 +996,8 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
       st.innerHTML='L’envoi automatique n’a pas fonctionné. <a href="mailto:contact@dmbandco.fr?subject='+encodeURIComponent('Message depuis le site')+'&body='+encodeURIComponent(txt)+'">Envoyez votre message par e-mail</a> ou appelez le <a href="tel:+33699065994">06 99 06 59 94</a>.';
       btn.disabled=false;
     };
-    fetch('https://artimano.fr/api/public/vitrine/dmb-and-co/demande',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:v('Nom'),phone:v('Téléphone'),email:v('email'),city:'',message:v('Message'),budget:'',projet:'Contact',surface:'',niveau:'',delai:'',estimation:'',source:'dmb-renovation.fr/contact',consent:true,website:v('website')})}).then(function(r){
-      if(!r.ok) return secours();
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'36e6a574-b3c4-4a29-ab3c-7b195d088e63',subject:'Message depuis le site — '+v('Nom'),from_name:'Site DMB & CO',botcheck:v('website')?'on':'',email:v('email'),'Nom':v('Nom'),'Téléphone':v('Téléphone'),'Message':v('Message'),'Consentement':'oui'})}).then(function(r){return r.json();}).then(function(j){
+      if(!j.success) return secours();
       f.innerHTML='<div class="ok" role="status"><strong>Merci, votre message est bien envoyé.</strong><p>Marie ou Alexandre vous répondent le plus rapidement possible.</p></div>';
     }).catch(secours);
   });

@@ -96,6 +96,9 @@ Les couleurs sont des variables CSS déclarées en haut de chaque page dans `:ro
 
 ## 6. Le simulateur d'estimation (`/simulateur/`, aussi sur l'accueil et `/contact/`)
 
+**Mise à jour du 07/12/2026 :** les formulaires (accueil, estimation, contact) envoient directement à contact@dmbandco.fr via Web3Forms (compte contact@dmbandco.fr, `https://api.web3forms.com/submit`). Ils ne passent plus par ArtiMano ni FormSubmit ; les indications contraires ci-dessous sont périmées. La page Contact a son propre formulaire simple.
+
+
 Questionnaire en 7 étapes, une question par écran, barre de progression :
 
 1. Projet : Rénovation complète / Rénovation partielle / Extension / Architecture d'intérieur
