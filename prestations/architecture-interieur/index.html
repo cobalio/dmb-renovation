@@ -813,6 +813,56 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
   <div class="arch"><img src="../../img/architecture-interieur-sejour-arche-niches-toulenne.jpg" alt="Séjour avec arche centrale et niches éclairées conçu par Marie Favier" fetchpriority="high" width="900" height="1200" decoding="async"></div>
 </section>
 
+<style>
+.vis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.vis+.vis{margin-top:clamp(48px,7vw,96px)}
+.vis img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px;display:block}
+.vis h2 em{display:block;color:var(--accent-text)}
+.vis .sub{margin-top:18px;font-family:var(--serif);font-size:1.35rem;color:var(--accent-text)}
+.vis p{margin-top:14px;color:var(--ink-2)}
+.vis .sign{margin-top:20px;text-align:right;font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--ink)}
+.vis.alt img{order:-1}
+.adn{margin-top:clamp(48px,7vw,96px)}
+.adn ol{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:a;padding:0;list-style:none}
+.adn li{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px 24px}
+.adn li::before{counter-increment:a;content:counter(a);display:block;font-family:var(--serif);font-size:2.8rem;line-height:1;color:var(--accent-text)}
+.adn h3{margin-top:14px;font-size:1.45rem}
+.adn li p{margin-top:10px;color:var(--ink-2)}
+@media (max-width:900px){.vis,.adn ol{grid-template-columns:minmax(0,1fr)}.vis.alt img{order:0}}
+</style>
+<section class="section" id="notre-vision">
+  <div class="wrap">
+    <div class="vis">
+      <div>
+        <h2>Marie Favier : <em>architecte d’intérieur pour un habitat qui vous ressemble</em></h2>
+        <p class="sub">Une approche humaine et concrète de la rénovation</p>
+        <p>« Une maison réussie n’est pas forcément la plus photogénique : c’est celle où l’on vit bien, tous les jours.</p>
+        <p>Avant de parler couleurs ou matériaux, je m’intéresse à votre façon de vivre : vos matins, les rangements qui débordent, la pièce où personne ne va.</p>
+        <p>Je commence par le <strong>plan</strong>. Quand les volumes, la circulation et la lumière sont justes, tout devient plus simple. La <strong>décoration</strong> vient ensuite révéler votre personnalité.</p>
+        <p>Et comme une belle idée doit aussi tenir sur le chantier, je la construis avec Alexandre, maître d’œuvre. »</p>
+        <p class="sign">Marie</p>
+      </div>
+      <img src="../../img/architecture-interieur-plan-dessine-main-marie-favier.jpg" alt="Plan d’aménagement dessiné à la main par Marie Favier, architecte d’intérieur">
+    </div>
+    <div class="vis alt">
+      <div>
+        <h2>Notre vision de l’habitat</h2>
+        <p>Derrière chaque projet, il y a une histoire de vie : une famille qui s’agrandit, un enfant qui prend son envol, le télétravail qui s’invite au salon, une maison tout juste achetée.</p>
+        <p>Notre métier est d’adapter votre intérieur à cette nouvelle page, pour la vraie vie, pour tous ceux qui y habitent et dans le respect de votre budget.</p>
+        <p class="sub">Et vous, comment voulez-vous vivre chez vous demain&nbsp;?</p>
+      </div>
+      <img src="../../img/marie-favier-architecte-interieur-conception-plans.jpg" alt="Marie Favier au travail sur les plans d’un projet de rénovation">
+    </div>
+    <div class="adn">
+      <h2 class="center">L’ADN de notre accompagnement</h2>
+      <ol>
+        <li><h3>Vous écouter vraiment</h3><p>Vos habitudes, vos goûts, les besoins de chacun à la maison et votre budget : tout commence par là.</p></li>
+        <li><h3>Explorer les possibles</h3><p>Nous étudions plusieurs pistes d’aménagement, pour que vous choisissiez en connaissance de cause.</p></li>
+        <li><h3>Rendre le projet concret</h3><p>Nous expliquons sans jargon, vérifions la faisabilité technique et coordonnons les artisans jusqu’à la réception.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
 <section class="section band">
   <div class="wrap">
     <div class="ptext">
