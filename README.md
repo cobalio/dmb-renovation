@@ -37,7 +37,7 @@ Chaque page est un dossier contenant un `index.html` → URL propre sans extensi
 /realisations/                      Galerie des chantiers (avant / après, légendes de Marie)
 /secteur/                           Sud-Gironde (liste des communes)
 /secteur/toulenne/  /langon/  /coimeres/   Pages villes = 1 page par ville où il y a de vrais chantiers
-/notre-equipe/                      Marie & Alexandre
+/notre-equipe/                      Alexandre & Marie
 /faq/                               Questions fréquentes (textes de Marie)
 /simulateur/                        « Estimation gratuite » : questionnaire en 7 étapes
 /contact/                           Contact (reprend le questionnaire)
