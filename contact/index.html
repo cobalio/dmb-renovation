@@ -906,16 +906,14 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
       </div>
     </div>
     <div class="form-card" style="display:block"><h2 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;margin-bottom:14px">Écrivez-nous</h2><p style="margin:-4px 0 16px;color:var(--ink-2)">Une question, une demande de rendez-vous ? Marie ou Alexandre vous répondent le plus rapidement possible.</p>
-<form class="sim" id="contactform" action="https://formsubmit.co/contact@dmbandco.fr" method="POST">
+<form class="sim" id="contactform" novalidate>
   <div class="row2"><label class="field">Nom<input type="text" name="Nom" autocomplete="name" required></label><label class="field">Téléphone<input type="tel" name="Téléphone" autocomplete="tel" inputmode="tel"></label></div>
   <label class="field">E-mail<input type="email" name="email" autocomplete="email" required></label>
   <label class="field">Message<textarea name="Message" rows="5" maxlength="2000" required></textarea></label>
-  <label class="hp" aria-hidden="true">Site web<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+  <label class="hp" aria-hidden="true">Site web<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
   <label class="consent"><input type="checkbox" name="Consentement" value="oui" required> J’accepte que mes coordonnées et mon message soient transmis à DMB &amp; CO pour être recontacté(e). Aucun autre usage.</label>
-  <input type="hidden" name="_subject" value="Message depuis la page Contact du site">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://dmb-renovation.fr/contact/?merci=1">
   <button class="btn btn-primary" type="submit">Envoyer mon message</button>
+  <p class="status" role="status" aria-live="polite"></p>
 </form></div>
   </div>
 </section>
@@ -985,7 +983,25 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
 
 
 <script>
-if(/[?&]merci=1/.test(location.search)){document.getElementById('contactform').innerHTML='<div class="ok" role="status"><strong>Merci, votre message est bien envoyé.</strong><p>Marie ou Alexandre vous répondent le plus rapidement possible.</p></div>';}
+(function(){
+  var f=document.getElementById('contactform'), st=f.querySelector('.status'), btn=f.querySelector('button[type=submit]');
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); st.className='status err';
+    if(!f.checkValidity()){f.reportValidity();st.textContent='Merci de compléter votre nom, votre e-mail, votre message et de cocher la case.';return;}
+    var v=function(n){return f.elements[n].value;};
+    st.className='status'; st.textContent='Envoi en cours…'; btn.disabled=true;
+    var secours=function(){
+      var txt='Nom : '+v('Nom')+'\nTéléphone : '+v('Téléphone')+'\nE-mail : '+v('email')+'\n\n'+v('Message');
+      st.className='status err';
+      st.innerHTML='L’envoi automatique n’a pas fonctionné. <a href="mailto:contact@dmbandco.fr?subject='+encodeURIComponent('Message depuis le site')+'&body='+encodeURIComponent(txt)+'">Envoyez votre message par e-mail</a> ou appelez le <a href="tel:+33699065994">06 99 06 59 94</a>.';
+      btn.disabled=false;
+    };
+    fetch('https://artimano.fr/api/public/vitrine/dmb-and-co/demande',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:v('Nom'),phone:v('Téléphone'),email:v('email'),city:'',message:v('Message'),budget:'',projet:'Contact',surface:'',niveau:'',delai:'',estimation:'',source:'dmb-renovation.fr/contact',consent:true,website:v('website')})}).then(function(r){
+      if(!r.ok) return secours();
+      f.innerHTML='<div class="ok" role="status"><strong>Merci, votre message est bien envoyé.</strong><p>Marie ou Alexandre vous répondent le plus rapidement possible.</p></div>';
+    }).catch(secours);
+  });
+})();
 </script>
 </body>
 </html>
