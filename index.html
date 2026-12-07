@@ -1108,25 +1108,22 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
         <a href="https://www.instagram.com/dmbandco_mf/" target="_blank" rel="noopener"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></span>@dmbandco_mf</a>
       </div>
     </div>
-    <div class="form-card" style="display:block"><h3 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;margin-bottom:14px">Demandez votre première estimation</h3><p style="margin:-4px 0 16px;color:var(--ink-2)">Décrivez votre projet : Marie ou Alexandre l’étudient et reviennent vers vous le plus rapidement possible.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-<form class="sim" id="sim" novalidate>
-  <div class="prog" aria-hidden="true"><i></i></div>
-  <div class="steps"></div>
-  <div class="nav"><button type="button" class="back">← Retour</button><span style="font-size:.85rem;color:var(--label)">Gratuit et sans engagement</span></div>
-  <noscript><p>Le simulateur nécessite JavaScript. Appelez-nous au 06 99 06 59 94 ou écrivez à contact@dmbandco.fr.</p></noscript>
+    <div>
+    <div class="form-card" style="display:block"><h3 style="font-family:var(--serif);font-weight:500;font-size:1.6rem;margin-bottom:14px">Écrivez-nous</h3><p style="margin:-4px 0 16px;color:var(--ink-2)">Une question, une demande de rendez-vous ? Marie ou Alexandre vous répondent le plus rapidement possible.</p>
+<form class="sim" id="contactform" novalidate>
+  <div class="row2"><label class="field">Nom<input type="text" name="Nom" autocomplete="name" required></label><label class="field">Téléphone<input type="tel" name="Téléphone" autocomplete="tel" inputmode="tel"></label></div>
+  <label class="field">E-mail<input type="email" name="email" autocomplete="email" required></label>
+  <label class="field">Message<textarea name="Message" rows="5" maxlength="2000" required></textarea></label>
+  <label class="hp" aria-hidden="true">Site web<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  <label class="consent"><input type="checkbox" name="Consentement" value="oui" required> J’accepte que mes coordonnées et mon message soient transmis à DMB &amp; CO pour être recontacté(e). Aucun autre usage.</label>
+  <button class="btn btn-primary" type="submit">Envoyer mon message</button>
+  <p class="status" role="status" aria-live="polite"></p>
 </form></div>
+    <div style="margin-top:16px;padding:20px 24px;border-radius:22px;background:var(--sage-2);color:#1F3328;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
+      <div style="flex:1 1 240px"><strong style="font-family:var(--serif);font-weight:500;font-size:1.35rem;display:block">Envie d’une estimation ?</strong><span>Répondez à quelques questions sur votre projet. C’est gratuit et sans engagement.</span></div>
+      <a class="btn btn-primary" href="simulateur/">Estimer mon projet</a>
+    </div>
+    </div>
   </div>
 </section>
 </main>
@@ -1300,6 +1297,27 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
     }).catch(secours);
   });
   show('projet');
+})();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('contactform'), st=f.querySelector('.status'), btn=f.querySelector('button[type=submit]');
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); st.className='status err';
+    if(!f.checkValidity()){f.reportValidity();st.textContent='Merci de compléter votre nom, votre e-mail, votre message et de cocher la case.';return;}
+    var v=function(n){return f.elements[n].value;};
+    st.className='status'; st.textContent='Envoi en cours…'; btn.disabled=true;
+    var secours=function(){
+      var txt='Nom : '+v('Nom')+'\nTéléphone : '+v('Téléphone')+'\nE-mail : '+v('email')+'\n\n'+v('Message');
+      st.className='status err';
+      st.innerHTML='L’envoi automatique n’a pas fonctionné. <a href="mailto:contact@dmbandco.fr?subject='+encodeURIComponent('Message depuis le site')+'&body='+encodeURIComponent(txt)+'">Envoyez votre message par e-mail</a> ou appelez le <a href="tel:+33699065994">06 99 06 59 94</a>.';
+      btn.disabled=false;
+    };
+    fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'36e6a574-b3c4-4a29-ab3c-7b195d088e63',subject:'Message depuis le site — '+v('Nom'),from_name:'Site DMB & CO',botcheck:v('website')?'on':'',email:v('email'),'Nom':v('Nom'),'Téléphone':v('Téléphone'),'Message':v('Message'),'Consentement':'oui'})}).then(function(r){return r.json();}).then(function(j){
+      if(!j.success) return secours();
+      f.innerHTML='<div class="ok" role="status"><strong>Merci, votre message est bien envoyé.</strong><p>Marie ou Alexandre vous répondent le plus rapidement possible.</p></div>';
+    }).catch(secours);
+  });
 })();
 </script>
 </body>
