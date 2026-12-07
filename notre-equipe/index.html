@@ -823,23 +823,107 @@ mark.ph{background:color-mix(in srgb,#E3BD3C 28%,transparent);color:inherit;padd
     <article class="team-card"><div class="arch"><img src="../img/marie-favier-architecte-interieur-langon.jpg" alt="Marie Favier, architecte d’intérieur et décoratrice, DMB &amp; CO" loading="lazy" width="800" height="1161" decoding="async"></div><h2>Marie FAVIER</h2><p class="role">Architecte d'intérieur & décoratrice</p><p>Passionnée par l'habitat et le bien-être de ses occupants, Marie imagine des intérieurs sur mesure, en repensant les volumes et en optimisant chaque espace pour l'adapter à votre mode de vie.</p><p><a href="tel:+33674483065">06 74 48 30 65</a> · <a href="mailto:contact@dmbandco.fr">contact@dmbandco.fr</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Marie%20Favier%20Architecte%20d%27Int%C3%A9rieur%20Langon&amp;query_place_id=ChIJMVpYNoZGv4MRtX7V0-1Z9Qo" target="_blank" rel="noopener">★ 4,9 · 21 avis Google</a> · <a href="https://search.google.com/local/writereview?placeid=ChIJMVpYNoZGv4MRtX7V0-1Z9Qo" target="_blank" rel="noopener">Donner mon avis</a></p></article>
   </div>
 </section>
-<section class="section band">
+<style>
+.vis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.vis+.vis{margin-top:clamp(48px,7vw,96px)}
+.vis img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px;display:block}
+.vis h2 em{display:block;color:var(--accent-text)}
+.vis .sub{margin-top:18px;font-family:var(--serif);font-size:1.35rem;color:var(--accent-text)}
+.vis p{margin-top:14px;color:var(--ink-2)}
+.vis .sign{margin-top:20px;text-align:right;font-family:var(--serif);font-style:italic;font-size:2rem;color:var(--ink)}
+.vis.alt img{order:-1}
+.adn{margin-top:clamp(48px,7vw,96px)}
+.adn ol{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:a;padding:0;list-style:none}
+.adn li{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px 24px}
+.adn li::before{counter-increment:a;content:counter(a);display:block;font-family:var(--serif);font-size:2.8rem;line-height:1;color:var(--accent-text)}
+.adn h3{margin-top:14px;font-size:1.45rem}
+.adn li p{margin-top:10px;color:var(--ink-2)}
+@media (max-width:900px){.vis,.adn ol{grid-template-columns:minmax(0,1fr)}.vis.alt img{order:0}}
+</style>
+<style>.vis .vh{font-family:var(--serif);font-size:clamp(1.8rem,1.3rem + 1.8vw,2.8rem);line-height:1.15}.vis .vh em{display:block;color:var(--accent-text)}
+.vis .kicker{display:block;margin-bottom:10px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--label);font-weight:700}
+.vals{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0}
+.vals li{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px 24px}
+.vals h3{font-size:1.5rem;color:var(--accent-text)}.vals p{margin-top:10px;color:var(--ink-2)}
+@media (max-width:900px){.vals{grid-template-columns:minmax(0,1fr)}.vis+.vis{margin-top:40px}}</style>
+<section class="section band" id="maitrise-oeuvre">
+  <div class="wrap">
+    <div class="vis">
+      <div>
+        <span class="kicker">Alexandre · maître d’œuvre</span>
+        <h2>Sur un chantier, <em>le maître d’œuvre est d’abord un solutionneur</em></h2>
+        <p>« Soyons francs : un chantier qui se déroule exactement comme prévu, c’est très rare.</p>
+        <p>Derrière un doublage, on découvre un mur humide. Sous un plancher, une poutre fatiguée. Un matériau arrive en retard, un artisan a un empêchement, un réseau n’est pas là où on l’attendait.</p>
+        <p>Mon métier commence précisément là. Un chantier, c’est de la <strong>gestion d’imprévus et de problèmes</strong>. Je cherche la cause, je vous propose des solutions avec leur coût et leur effet sur le planning, vous décidez, et je fais avancer.</p>
+        <p>Vous n’avez pas à arbitrer seul entre deux artisans, ni à découvrir le problème trop tard. Je suis sur le terrain pour le voir, vous le dire clairement et le régler. »</p>
+        <p class="sign">Alex</p>
+      </div>
+      <img src="../img/alexandre-favier-maitre-oeuvre-terrain.jpg" alt="Alexandre Favier, maître d’œuvre, sur le terrain" loading="lazy" style="aspect-ratio:3/4;max-width:460px;justify-self:center">
+    </div>
+    <div class="adn">
+      <ol>
+        <li><h3>Anticiper</h3><p>Visite technique, lecture des plans et consultation des artisans : beaucoup de problèmes se règlent avant le premier coup de masse.</p></li>
+        <li><h3>Résoudre</h3><p>Quand l’imprévu arrive, une réponse claire : ce qui se passe, les solutions possibles, leur coût et leur délai.</p></li>
+        <li><h3>Garder le cap</h3><p>Coordination des corps de métier, suivi du budget et du planning, contrôle des travaux jusqu’à la réception.</p></li>
+      </ol>
+    </div>
+    <div class="real-foot center"><a class="btn btn-outline" href="../prestations/maitrise-oeuvre/">La maîtrise d’œuvre en détail</a></div>
+  </div>
+</section>
+<section class="section" id="architecture-interieur">
   <div class="wrap">
     <div class="ptext">
       <div><span class="eyebrow" style="font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--label);font-weight:700">Architecte d’intérieur pour un habitat pensé pour VOUS !</span><h2 style="margin-top:10px">Optimisation d’espace & aménagement sur-mesure</h2></div>
       <div><p>Concevoir des intérieurs à la fois esthétiques, fonctionnels et adaptés à la vie de chacun est ma priorité. Résoudre les problématiques liées à l’agencement, au confort ou à l’harmonie d’un lieu est une vraie passion.</p><p>L’écoute, l’authenticité et la rigueur guident chacun de mes projets, pour que votre intérieur devienne un véritable refuge pensé pour vous.</p><p style="margin-top:16px;font-style:italic">— Marie</p></div>
     </div>
-    <h2 class="center" id="valeurs" style="margin-top:clamp(40px,5vw,64px)">Nos valeurs</h2>
-    <ul class="eng3"><li><strong>PERTINENCE</strong>Des solutions d’aménagements pratiques et fonctionnelles.</li><li><strong>SUR-MESURE</strong>Des solutions qui s’adaptent aux besoins et au budget de chacun.</li><li><strong>DURABILITÉ</strong>Des solutions qui répondent aux besoins d’aujourd’hui mais pensées pour demain.</li></ul>
+    <div style="margin-top:clamp(48px,7vw,96px)">
+    <div class="vis">
+      <div>
+        <h3 class="vh">Marie Favier : <em>architecte d’intérieur pour un habitat qui vous ressemble</em></h3>
+        <p class="sub">Une approche humaine et concrète de la rénovation</p>
+        <p>« Une maison réussie n’est pas forcément la plus photogénique : c’est celle où l’on vit bien, tous les jours.</p>
+        <p>Avant de parler couleurs ou matériaux, je m’intéresse à votre façon de vivre : vos matins, les rangements qui débordent, la pièce où personne ne va.</p>
+        <p>Je commence par le <strong>plan</strong>. Quand les volumes, la circulation et la lumière sont justes, tout devient plus simple. La <strong>décoration</strong> vient ensuite révéler votre personnalité.</p>
+        <p>Et comme une belle idée doit aussi tenir sur le chantier, je la construis avec Alexandre, maître d’œuvre. »</p>
+        <p class="sign">Marie</p>
+      </div>
+      <img src="../img/architecture-interieur-plan-dessine-main-marie-favier.jpg" alt="Plan d’aménagement dessiné à la main par Marie Favier, architecte d’intérieur">
+    </div>
+    <div class="vis alt">
+      <div>
+        <h2>Notre vision de l’habitat</h2>
+        <p>Derrière chaque projet, il y a une histoire de vie : une famille qui s’agrandit, un enfant qui prend son envol, le télétravail qui s’invite au salon, une maison tout juste achetée.</p>
+        <p>Notre métier est d’adapter votre intérieur à cette nouvelle page, pour la vraie vie, pour tous ceux qui y habitent et dans le respect de votre budget.</p>
+        <p class="sub">Et vous, comment voulez-vous vivre chez vous demain&nbsp;?</p>
+      </div>
+      <img src="../img/decoration-interieur-planche-matieres-couleurs.jpg" alt="Planche de matières et de couleurs pour un projet de décoration">
+    </div>
+    <div class="adn">
+      <h2 class="center">L’ADN de mon accompagnement</h2>
+      <ol>
+        <li><h3>Vous écouter vraiment</h3><p>Vos habitudes, vos goûts, les besoins de chacun à la maison et votre budget : tout commence par là.</p></li>
+        <li><h3>Explorer les possibles</h3><p>Nous étudions plusieurs pistes d’aménagement, pour que vous choisissiez en connaissance de cause.</p></li>
+        <li><h3>Rendre le projet concret</h3><p>Nous expliquons sans jargon, vérifions la faisabilité technique et coordonnons les artisans jusqu’à la réception.</p></li>
+      </ol>
+    </div>
+  </div>
+    <div class="real-foot center"><a class="btn btn-outline" href="../prestations/architecture-interieur/">L’architecture d’intérieur en détail</a></div>
+  </div>
+</section>
+<section class="section band" id="valeurs">
+  <div class="wrap">
+    <h2 class="center">Nos valeurs</h2>
+    <p class="lead center" style="margin-top:14px">Une architecte d’intérieur et un maître d’œuvre, une même façon de travailler.</p>
+    <ul class="vals"><li><h3>Écoute</h3><p>Tout commence par vous : vos habitudes, vos envies, les besoins de chacun à la maison et votre budget.</p></li><li><h3>Authenticité</h3><p>Nous disons les choses simplement, y compris quand une idée est difficile à réaliser ou trop coûteuse.</p></li><li><h3>Pertinence</h3><p>Des solutions d’aménagements pratiques et fonctionnelles, pensées pour la vraie vie avant l’effet de mode.</p></li><li><h3>Sur-mesure</h3><p>Des solutions qui s’adaptent aux besoins et au budget de chacun. Aucun foyer ne vit comme un autre.</p></li><li><h3>Rigueur</h3><p>Des plans précis, des devis analysés et un chantier suivi de près, jusqu’aux réserves de la réception.</p></li><li><h3>Durabilité</h3><p>Des solutions qui répondent aux besoins d’aujourd’hui mais pensées pour demain, avec des matériaux choisis pour durer.</p></li></ul>
   </div>
 </section>
 <section class="section">
   <div class="wrap">
     <div class="ptext">
       <h2>UN PROJET ?</h2>
-      <div><ul style="display:grid;gap:8px;color:var(--ink-2)"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un intérieur mal agencé, où vous vous sentez à l’étroit ;</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un intérieur qui ne correspond plus à votre mode de vie (naissance, départ d’un enfant, télétravail…)</li></ul><p style="margin-top:16px">Autant de problématiques pour lesquelles je trouve des solutions concrètes en rendant chaque mètre carré fonctionnel, fluide et adapté aux besoins de tous les co-habitants.</p></div>
+      <div><ul style="display:grid;gap:8px;color:var(--ink-2)"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un intérieur mal agencé, où vous vous sentez à l’étroit ;</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un intérieur qui ne correspond plus à votre mode de vie (naissance, départ d’un enfant, télétravail…) ;</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un logement à adapter pour bien vieillir chez soi : douche de plain-pied, passages plus larges, rangements à portée de main, pour rester autonome et en sécurité ;</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg> un nouveau logement tout juste acheté, à transformer selon votre mode de vie, idéalement avant d’emménager.</li></ul><p style="margin-top:16px">Autant de problématiques pour lesquelles je trouve des solutions concrètes en rendant chaque mètre carré fonctionnel, fluide et adapté aux besoins de tous les co-habitants.</p></div>
     </div>
-    <div class="pgal" style="margin-top:36px"><button class="shot" type="button" aria-label="Agrandir : Marie Favier au travail"><span class="tag ">Conception</span><img src="../img/marie-favier-architecte-interieur-conception-plans.jpg" alt="Marie Favier au travail" loading="lazy" width="1600" height="1062" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Plan dessiné à la main"><span class="tag ">Conception</span><img src="../img/architecture-interieur-plan-dessine-main-marie-favier.jpg" alt="Plan dessiné à la main" loading="lazy" width="1600" height="1066" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Choix des couleurs"><span class="tag ">Conception</span><img src="../img/decoration-interieur-choix-couleurs-nuancier.jpg" alt="Choix des couleurs" loading="lazy" width="1062" height="1600" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Alexandre Favier sur le terrain"><span class="tag ">Chantier</span><img src="../img/alexandre-favier-maitre-oeuvre-terrain.jpg" alt="Alexandre Favier sur le terrain" loading="lazy" width="1200" height="1600" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Suivi de chantier à Langon"><span class="tag ">Chantier</span><img src="../img/chantier-renovation-maison-platrerie-isolation-langon.webp" alt="Suivi de chantier à Langon" loading="lazy" width="1400" height="1050" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Alexandre Favier, maître d’œuvre"><span class="tag ">Chantier</span><img src="../img/alexandre-favier-maitre-oeuvre-portrait.jpg" alt="Alexandre Favier, maître d’œuvre" loading="lazy" width="1048" height="1501" decoding="async"></button></div>
+    <div class="pgal" style="margin-top:36px"><button class="shot" type="button" aria-label="Agrandir : Choix des couleurs"><span class="tag ">Conception</span><img src="../img/decoration-interieur-choix-couleurs-nuancier.jpg" alt="Choix des couleurs" loading="lazy" width="1062" height="1600" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Suivi de chantier à Langon"><span class="tag ">Chantier</span><img src="../img/chantier-renovation-maison-platrerie-isolation-langon.webp" alt="Suivi de chantier à Langon" loading="lazy" width="1400" height="1050" decoding="async"></button><button class="shot" type="button" aria-label="Agrandir : Séjour rénové à Toulenne"><span class="tag after">Après</span><img src="../img/renovation-maison-100m2-toulenne-apres-travaux.webp" alt="Séjour rénové à Toulenne" loading="lazy" width="1400" height="1050" decoding="async"></button></div>
   </div>
 </section>
 
